@@ -174,7 +174,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-11-28",
+  "ultimo_visto": "2026-11-29",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -917,7 +917,7 @@
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS1740/id-48897343/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS1740/id-48897343/",
   "primeiro_visto": "2026-11-17",
-  "ultimo_visto": "2026-11-28",
+  "ultimo_visto": "2026-11-29",
   "telefone": null,
   "whatsapp": null,
   "creci": null,
@@ -1217,7 +1217,7 @@
    "portaria 24h"
   ],
   "primeiro_visto": "2026-11-22",
-  "ultimo_visto": "2026-11-28",
+  "ultimo_visto": "2026-11-29",
   "historico_precos": [
    {
     "data": "2026-11-22",
@@ -1252,11 +1252,49 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-11-28",
+  "ultimo_visto": "2026-11-29",
   "historico_precos": [
    {
     "data": "2026-11-26",
     "custo_total": 1730
+   }
+  ]
+ },
+ "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-45021937/": {
+  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-45021937/",
+  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-45021937/",
+  "titulo": "2 quartos (1 suíte), varanda gourmet, Torre Amintas Barros, Av. Amintas Barros",
+  "bairro": "Lagoa Nova",
+  "custo_total": 2200,
+  "aluguel": 2200,
+  "condominio": null,
+  "iptu": null,
+  "area": 55,
+  "quartos": 2,
+  "banheiros": 2,
+  "vagas": 1,
+  "andar": "a confirmar",
+  "imobiliaria": "Jean Imóveis",
+  "creci": "5803",
+  "telefone": "(84) 99658-2659",
+  "whatsapp": "84987365464",
+  "nota": 10,
+  "flags": [
+   "andar a confirmar",
+   "condomínio/IPTU a confirmar (anúncio indica isento)",
+   "custo total a confirmar"
+  ],
+  "varanda": 1,
+  "p24": 0,
+  "vent": 0,
+  "mob": 0,
+  "atual": "2026-08-11",
+  "primeiro_visto": "2026-11-29",
+  "ultimo_visto": "2026-11-29",
+  "historico_precos": [
+   {
+    "data": "2026-11-29",
+    "custo_total": 2200
    }
   ]
  }
