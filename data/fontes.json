@@ -15,7 +15,7 @@
  "portais_sem_resultado": [
   "quintoandar"
  ],
- "ultima_execucao": "2026-12-01",
+ "ultima_execucao": "2026-12-02",
  "imobiliarias_sem_site_util": "buscas por imobiliárias retornaram só portais agregadores (trovit, mitula, casamineira)",
  "obs_2026-11-21": "Chaves na Mão listagens truncadas; imobiliárias: sem site útil novo",
  "obs_2026-11-22": "Chaves na Mão truncado; WebSearch só portais; sem site de imobiliária útil",
@@ -27,5 +27,6 @@
  "obs_2026-11-28": "Chaves na Mão truncado; sem novos aprovados; sem site de imobiliária útil",
  "obs_2026-11-29": "Chaves na Mão truncado; 1 novo aprovado (Torre Amintas Barros); ZAP 403",
  "obs_2026-11-30": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb 403 (não retestados); sem site de imobiliária útil",
- "obs_2026-12-01": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb 403 (não retestados); sem site de imobiliária útil"
+ "obs_2026-12-01": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb 403 (não retestados); sem site de imobiliária útil",
+ "obs_2026-12-02": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb 403 (não retestados); sem site de imobiliária útil"
 }
