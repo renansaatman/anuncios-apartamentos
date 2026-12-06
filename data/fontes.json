@@ -15,7 +15,7 @@
  "portais_sem_resultado": [
   "quintoandar"
  ],
- "ultima_execucao": "2026-12-05",
+ "ultima_execucao": "2026-12-06",
  "imobiliarias_sem_site_util": "buscas por imobiliárias retornaram só portais agregadores (trovit, mitula, casamineira)",
  "obs_2026-11-21": "Chaves na Mão listagens truncadas; imobiliárias: sem site útil novo",
  "obs_2026-11-22": "Chaves na Mão truncado; WebSearch só portais; sem site de imobiliária útil",
@@ -31,5 +31,6 @@
  "obs_2026-12-02": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb 403 (não retestados); sem site de imobiliária útil",
  "obs_2026-12-03": "Chaves na Mão truncado; 0 novos aprovados (Torres dos Potiguaras 49423686 térreo/1 banheiro eliminado); ZAP/VivaReal/Imovelweb 403 (só WebSearch); sem site de imobiliária útil",
  "obs_2026-12-04": "Chaves na Mão truncado; 0 novos aprovados; ZAP 403 (só WebSearch); sem site de imobiliária útil",
- "obs_2026-12-05": "Chaves na Mão truncado; 0 novos aprovados (Pitimbu 48493831/49375214 sem cond/IPTU: estimativa >R$2.300, eliminados; Candelária 48878210 >R$2.300); ZAP/VivaReal 403 (só WebSearch); sem site de imobiliária útil"
+ "obs_2026-12-05": "Chaves na Mão truncado; 0 novos aprovados (Pitimbu 48493831/49375214 sem cond/IPTU: estimativa >R$2.300, eliminados; Candelária 48878210 >R$2.300); ZAP/VivaReal 403 (só WebSearch); sem site de imobiliária útil",
+ "obs_2026-12-06": "Chaves na Mão truncado; 0 novos aprovados; Barão de Lucena 62 reconfirmado; ZAP/VivaReal/Imovelweb 403 (não retestados)"
 }
