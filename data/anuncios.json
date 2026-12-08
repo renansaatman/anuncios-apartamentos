@@ -174,7 +174,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-01",
+  "ultimo_visto": "2026-12-08",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -917,7 +917,7 @@
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS1740/id-48897343/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS1740/id-48897343/",
   "primeiro_visto": "2026-11-17",
-  "ultimo_visto": "2026-12-07",
+  "ultimo_visto": "2026-12-08",
   "telefone": null,
   "whatsapp": null,
   "creci": null,
@@ -1295,6 +1295,45 @@
    {
     "data": "2026-11-29",
     "custo_total": 2200
+   }
+  ]
+ },
+ "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1700/id-49617620/": {
+  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1700/id-49617620/",
+  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1700/id-49617620/",
+  "titulo": "2 quartos (1 suíte), Av. Maria Lacerda Montenegro, 32, Nova Parnamirim",
+  "bairro": "Nova Parnamirim",
+  "custo_total": 1700,
+  "aluguel": 1700,
+  "condominio": 0,
+  "iptu": 0,
+  "area": 56,
+  "quartos": 2,
+  "banheiros": 2,
+  "vagas": 1,
+  "andar": "a confirmar",
+  "imobiliaria": "Elienai (anunciante; imobiliária não informada)",
+  "creci": null,
+  "telefone": null,
+  "whatsapp": null,
+  "nota": 60,
+  "flags": [
+   "andar a confirmar",
+   "elevador a confirmar",
+   "anunciante (particular x imobiliária) e CRECI a confirmar",
+   "condomínio/IPTU incluídos no aluguel"
+  ],
+  "varanda": 0,
+  "p24": 0,
+  "vent": 0,
+  "mob": 0,
+  "atual": "2026-12-08",
+  "primeiro_visto": "2026-12-08",
+  "ultimo_visto": "2026-12-08",
+  "historico_precos": [
+   {
+    "data": "2026-12-08",
+    "custo_total": 1700
    }
   ]
  }
