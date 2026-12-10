@@ -35,5 +35,6 @@
  "obs_2026-12-06": "Chaves na Mão truncado; 0 novos aprovados; Barão de Lucena 62 reconfirmado; ZAP/VivaReal/Imovelweb 403 (não retestados)",
  "obs_2026-12-07": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb 403 (não retestados)",
  "obs_2026-12-09": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb 403 (só WebSearch)",
- "obs_2026-12-10": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb só via WebSearch; sem site de imobiliária útil"
+ "obs_2026-12-10": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb só via WebSearch; sem site de imobiliária útil",
+ "obs_2026-12-10b": "2ª execução do dia: listagens completas lidas por curl (Lagoa Nova 28, Capim Macio 33 em 2 págs.; demais ≤30 numa página); 0 novos aprovados (Nova Parnamirim 49633547 e Pitimbu 49667271 sem cond/IPTU: estimativa >R$2.300; 49662481 térreo); sem quedas de preço"
 }
