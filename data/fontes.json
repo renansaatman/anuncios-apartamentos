@@ -15,7 +15,7 @@
  "portais_sem_resultado": [
   "quintoandar"
  ],
- "ultima_execucao": "2026-12-10",
+ "ultima_execucao": "2026-12-11",
  "imobiliarias_sem_site_util": "buscas por imobiliárias retornaram só portais agregadores (trovit, mitula, casamineira)",
  "obs_2026-11-21": "Chaves na Mão listagens truncadas; imobiliárias: sem site útil novo",
  "obs_2026-11-22": "Chaves na Mão truncado; WebSearch só portais; sem site de imobiliária útil",
@@ -36,5 +36,6 @@
  "obs_2026-12-07": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb 403 (não retestados)",
  "obs_2026-12-09": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb 403 (só WebSearch)",
  "obs_2026-12-10": "Chaves na Mão truncado; 0 novos aprovados; ZAP/VivaReal/Imovelweb só via WebSearch; sem site de imobiliária útil",
- "obs_2026-12-10b": "2ª execução do dia: listagens completas lidas por curl (Lagoa Nova 28, Capim Macio 33 em 2 págs.; demais ≤30 numa página); 0 novos aprovados (Nova Parnamirim 49633547 e Pitimbu 49667271 sem cond/IPTU: estimativa >R$2.300; 49662481 térreo); sem quedas de preço"
+ "obs_2026-12-10b": "2ª execução do dia: listagens completas lidas por curl (Lagoa Nova 28, Capim Macio 33 em 2 págs.; demais ≤30 numa página); 0 novos aprovados (Nova Parnamirim 49633547 e Pitimbu 49667271 sem cond/IPTU: estimativa >R$2.300; 49662481 térreo); sem quedas de preço",
+ "obs_2026-12-11": "Listagens completas por curl (2-quartos/3-quartos/4-quartos por bairro, ≤30 cada): Lagoa Nova 28, Candelária 15, Capim Macio 32, Pitimbu 12, Nova Parnamirim 27 — 100% lidos; 15 candidatos novos avaliados, 0 aprovados; 2 antigos eliminados (48294269, 48897343); imobiliárias: WebSearch só portais"
 }

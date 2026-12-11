@@ -174,7 +174,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-10",
+  "ultimo_visto": "2026-12-11",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -258,7 +258,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-10",
+  "ultimo_visto": "2026-12-11",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -796,7 +796,7 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-10",
+  "ultimo_visto": "2026-12-11",
   "historico_precos": [
    {
     "data": "2026-11-09",
@@ -841,42 +841,6 @@
    }
   ]
  },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-rn-natal-capim-macio-55m2-RS1500/id-48294269/": {
-  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-rn-natal-capim-macio-55m2-RS1500/id-48294269/",
-  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-rn-natal-capim-macio-55m2-RS1500/id-48294269/",
-  "titulo": "Apartamento 2 quartos, 55 m², R. Prefeito Expedito Alves, 1450",
-  "bairro": "Capim Macio",
-  "aluguel": 1500,
-  "condominio": 350,
-  "iptu": 80,
-  "area": 55,
-  "quartos": 2,
-  "banheiros": 1,
-  "vagas": null,
-  "andar": null,
-  "imobiliaria": null,
-  "creci": null,
-  "telefone": null,
-  "whatsapp": null,
-  "custo_total": 1930,
-  "nota": 10,
-  "flags": [
-   "andar a confirmar",
-   "elevador a confirmar",
-   "custo total a confirmar (cond./IPTU estimados)",
-   "anunciante/CRECI a confirmar",
-   "vaga a confirmar",
-   "apenas 1 banheiro inferido – conferir"
-  ],
-  "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-10",
-  "historico_precos": [
-   {
-    "data": "2026-11-09",
-    "custo_total": 1930
-   }
-  ]
- },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1190/id-48424096/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1190/id-48424096/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1190/id-48424096/",
@@ -912,52 +876,6 @@
    }
   ],
   "atual": "2026-11-05"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS1740/id-48897343/": {
-  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS1740/id-48897343/",
-  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS1740/id-48897343/",
-  "primeiro_visto": "2026-11-17",
-  "ultimo_visto": "2026-12-10",
-  "telefone": null,
-  "whatsapp": null,
-  "creci": null,
-  "iptu_est": 1,
-  "mob": 0,
-  "titulo": "2 quartos (1 suíte), 56 m², andar alto, Cond. Estrela de Natal, R. Barão de Lucena, 62",
-  "bairro": "Pitimbu",
-  "aluguel": 1740,
-  "condominio": 460,
-  "iptu": 0,
-  "area": 56,
-  "quartos": 2,
-  "banheiros": 2,
-  "vagas": 1,
-  "andar": "alto (nº a confirmar)",
-  "imobiliaria": "Gorett Imobiliária",
-  "varanda": 0,
-  "p24": 1,
-  "vent": 1,
-  "atual": "2026-11-16",
-  "custo_total": 2200,
-  "ppm2": 39.285714285714285,
-  "nota": 23,
-  "conf": [
-   "IPTU a confirmar (R$ 200 no anúncio; se mensal o total passa de R$ 2.300)",
-   "CRECI a confirmar",
-   "andar a confirmar (nº)"
-  ],
-  "flags": [
-   "IPTU a confirmar (R$ 200 no anúncio; se mensal o total passa de R$ 2.300)",
-   "CRECI a confirmar",
-   "andar a confirmar (nº)",
-   "vaga descoberta no 1º andar"
-  ],
-  "historico_precos": [
-   {
-    "data": "2026-11-17",
-    "custo_total": 2200
-   }
-  ]
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS2100/id-48620406/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS2100/id-48620406/",
@@ -1252,7 +1170,7 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-10",
+  "ultimo_visto": "2026-12-11",
   "historico_precos": [
    {
     "data": "2026-11-26",
