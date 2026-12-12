@@ -174,7 +174,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-11",
+  "ultimo_visto": "2026-12-12",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -258,7 +258,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-11",
+  "ultimo_visto": "2026-12-12",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -796,7 +796,7 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-11",
+  "ultimo_visto": "2026-12-12",
   "historico_precos": [
    {
     "data": "2026-11-09",
@@ -1170,7 +1170,7 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-11",
+  "ultimo_visto": "2026-12-12",
   "historico_precos": [
    {
     "data": "2026-11-26",
@@ -1252,6 +1252,43 @@
    {
     "data": "2026-12-08",
     "custo_total": 1700
+   }
+  ]
+ },
+ "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-56m2-RS2300/id-47707038/": {
+  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-56m2-RS2300/id-47707038/",
+  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-56m2-RS2300/id-47707038/",
+  "titulo": "2 quartos (1 suíte), Rua Barão de Lucena, 62 – Pitimbu",
+  "bairro": "Pitimbu",
+  "aluguel": 2300,
+  "condominio": 0,
+  "iptu": 0,
+  "custo_total": 2300,
+  "area": 56,
+  "quartos": 2,
+  "banheiros": 2,
+  "vagas": 1,
+  "andar": "a confirmar",
+  "imobiliaria": "Aliança Imobiliária",
+  "creci": "CRECI 4949",
+  "telefone": "(84) 3234-3333",
+  "whatsapp": null,
+  "varanda": 0,
+  "p24": 1,
+  "vent": 0,
+  "mob": 0,
+  "atual": "2026-12-11",
+  "flags": [
+   "andar a confirmar",
+   "condomínio e IPTU incluídos no aluguel (R$ 2.300 total)"
+  ],
+  "nota": 15,
+  "primeiro_visto": "2026-12-12",
+  "ultimo_visto": "2026-12-12",
+  "historico_precos": [
+   {
+    "data": "2026-12-12",
+    "custo_total": 2300
    }
   ]
  }
