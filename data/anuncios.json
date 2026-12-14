@@ -174,7 +174,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-13",
+  "ultimo_visto": "2026-12-14",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -258,7 +258,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-13",
+  "ultimo_visto": "2026-12-14",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -796,7 +796,7 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-13",
+  "ultimo_visto": "2026-12-14",
   "historico_precos": [
    {
     "data": "2026-11-09",
@@ -1170,7 +1170,7 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-13",
+  "ultimo_visto": "2026-12-14",
   "historico_precos": [
    {
     "data": "2026-11-26",
@@ -1284,11 +1284,50 @@
   ],
   "nota": 15,
   "primeiro_visto": "2026-12-12",
-  "ultimo_visto": "2026-12-13",
+  "ultimo_visto": "2026-12-14",
   "historico_precos": [
    {
     "data": "2026-12-12",
     "custo_total": 2300
+   }
+  ]
+ },
+ "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1800/id-49824134/": {
+  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1800/id-49824134/",
+  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1800/id-49824134/",
+  "titulo": "2 quartos (1 suíte), Av. Maria Lacerda Montenegro, 32 – Nova Parnamirim (Jardins)",
+  "bairro": "Nova Parnamirim",
+  "aluguel": 1800,
+  "condominio": 0,
+  "iptu": 0,
+  "custo_total": 1800,
+  "area": 56,
+  "quartos": 2,
+  "banheiros": 2,
+  "vagas": 1,
+  "andar": "a confirmar",
+  "imobiliaria": "Elienai (corretor)",
+  "creci": "CRECI (nº a confirmar)",
+  "telefone": null,
+  "whatsapp": null,
+  "varanda": 0,
+  "p24": 0,
+  "vent": 0,
+  "mob": 0,
+  "atual": "2026-12-13",
+  "flags": [
+   "andar a confirmar",
+   "elevador a confirmar",
+   "condomínio e IPTU incluídos no aluguel",
+   "nº CRECI a confirmar"
+  ],
+  "nota": 36,
+  "primeiro_visto": "2026-12-14",
+  "ultimo_visto": "2026-12-14",
+  "historico_precos": [
+   {
+    "data": "2026-12-14",
+    "custo_total": 1800
    }
   ]
  }
