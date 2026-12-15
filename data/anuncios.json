@@ -40,7 +40,8 @@
     "data": "2026-10-28",
     "custo_total": 2299
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-candelaria-RS1700/id-35951403/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-candelaria-RS1700/id-35951403/",
@@ -137,7 +138,8 @@
     "data": "2026-11-22",
     "custo_total": 1765
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-58m2-RS1350/id-43004714/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-58m2-RS1350/id-43004714/",
@@ -174,7 +176,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-14",
+  "ultimo_visto": "2026-12-15",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -223,7 +225,8 @@
     "data": "2026-10-28",
     "custo_total": 1180
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-74m2-RS1800/id-41664360/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-74m2-RS1800/id-41664360/",
@@ -258,7 +261,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-14",
+  "ultimo_visto": "2026-12-15",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -311,7 +314,8 @@
    "elevador a confirmar",
    "vaga a confirmar",
    "custo total a confirmar"
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-55m2-RS1400/id-48129190/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-55m2-RS1400/id-48129190/",
@@ -440,7 +444,8 @@
     "custo_total": 1695
    }
   ],
-  "ppm2": 28.25
+  "ppm2": 28.25,
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-candelaria-95m2-RS1400/id-48040759/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-candelaria-95m2-RS1400/id-48040759/",
@@ -580,7 +585,8 @@
     "custo_total": 2090
    }
   ],
-  "nota": 16
+  "nota": 16,
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-78m2-RS2200/id-46873397/": {
   "titulo": "2 quartos (1 suíte), 65 m², R. Angelin, 55 (aluguel inclui cond. e IPTU)",
@@ -659,7 +665,8 @@
     "data": "2026-11-05",
     "custo_total": 2300
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-55m2-RS900/id-48157790/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-55m2-RS900/id-48157790/",
@@ -695,7 +702,8 @@
     "data": "2026-11-08",
     "custo_total": 1380
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-55m2-RS900/id-48467742/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-55m2-RS900/id-48467742/",
@@ -731,7 +739,8 @@
     "data": "2026-11-08",
     "custo_total": 1480
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-47867974/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-47867974/",
@@ -766,7 +775,8 @@
     "data": "2026-11-09",
     "custo_total": 2250
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-77m2-RS1900/id-47604676/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-77m2-RS1900/id-47604676/",
@@ -796,14 +806,13 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-14",
+  "ultimo_visto": "2026-12-15",
   "historico_precos": [
    {
     "data": "2026-11-09",
     "custo_total": 2250
    }
-  ],
-  "provavelmente_alugado": true
+  ]
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-rn-natal-capim-macio-60m2-RS1500/id-47614159/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-rn-natal-capim-macio-60m2-RS1500/id-47614159/",
@@ -839,7 +848,8 @@
     "data": "2026-11-09",
     "custo_total": 1930
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1190/id-48424096/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1190/id-48424096/",
@@ -875,7 +885,8 @@
     "custo_total": 1562
    }
   ],
-  "atual": "2026-11-05"
+  "atual": "2026-11-05",
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS2100/id-48620406/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-RS2100/id-48620406/",
@@ -920,7 +931,8 @@
     "data": "2026-11-17",
     "custo_total": 2100
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-capim-macio-RS1400/id-31479086/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-capim-macio-RS1400/id-31479086/",
@@ -963,7 +975,8 @@
   "varanda": 0,
   "p24": 0,
   "vent": 0,
-  "mob": 0
+  "mob": 0,
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1750/id-48831396/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1750/id-48831396/",
@@ -1010,7 +1023,8 @@
   "varanda": 0,
   "p24": 0,
   "vent": 0,
-  "mob": 0
+  "mob": 0,
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-rn-natal-lagoa-nova-58m2-RS1100/id-48467743/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-rn-natal-lagoa-nova-58m2-RS1100/id-48467743/",
@@ -1057,7 +1071,8 @@
   "varanda": 0,
   "p24": 0,
   "vent": 0,
-  "mob": 0
+  "mob": 0,
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-80m2-RS1200/id-49069709/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-80m2-RS1200/id-49069709/",
@@ -1106,7 +1121,8 @@
     "data": "2026-11-21",
     "custo_total": 1890
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-capim-macio-RS1900/id-48834603/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-capim-macio-RS1900/id-48834603/",
@@ -1141,7 +1157,8 @@
     "data": "2026-11-22",
     "custo_total": 1900
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-60m2-RS1300/id-49147237/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-60m2-RS1300/id-49147237/",
@@ -1170,7 +1187,7 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-14",
+  "ultimo_visto": "2026-12-15",
   "historico_precos": [
    {
     "data": "2026-11-26",
@@ -1214,7 +1231,8 @@
     "data": "2026-11-29",
     "custo_total": 2200
    }
-  ]
+  ],
+  "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1700/id-49617620/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1700/id-49617620/",
@@ -1284,7 +1302,7 @@
   ],
   "nota": 15,
   "primeiro_visto": "2026-12-12",
-  "ultimo_visto": "2026-12-14",
+  "ultimo_visto": "2026-12-15",
   "historico_precos": [
    {
     "data": "2026-12-12",
@@ -1328,6 +1346,51 @@
    {
     "data": "2026-12-14",
     "custo_total": 1800
+   }
+  ]
+ },
+ "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49839411/": {
+  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49839411/",
+  "titulo": "Apartamento mobiliado 2/4 suíte, Av. Maria Lacerda Montenegro, 32 (Jardins)",
+  "bairro": "Nova Parnamirim",
+  "aluguel": 2200,
+  "condominio": 0,
+  "iptu": 0,
+  "area": 56,
+  "quartos": 2,
+  "banheiros": 2,
+  "vagas": 1,
+  "andar": null,
+  "imobiliaria": "Elienai (corretor)",
+  "varanda": 0,
+  "p24": 0,
+  "vent": 0,
+  "mob": 1,
+  "atual": "2026-12-15",
+  "conf": [
+   "andar a confirmar",
+   "elevador a confirmar",
+   "condomínio e IPTU incluídos no valor (custo total a confirmar)"
+  ],
+  "iptu_est": 0,
+  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49839411/",
+  "custo_total": 2200,
+  "ppm2": 39.285714285714285,
+  "nota": 1,
+  "flags": [
+   "andar a confirmar",
+   "elevador a confirmar",
+   "condomínio e IPTU incluídos no valor (custo total a confirmar)"
+  ],
+  "creci": "6395",
+  "telefone": null,
+  "whatsapp": null,
+  "primeiro_visto": "2026-12-15",
+  "ultimo_visto": "2026-12-15",
+  "historico_precos": [
+   {
+    "data": "2026-12-15",
+    "custo_total": 2200
    }
   ]
  }
