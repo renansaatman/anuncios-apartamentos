@@ -15,7 +15,7 @@
  "portais_sem_resultado": [
   "quintoandar"
  ],
- "ultima_execucao": "2026-12-15",
+ "ultima_execucao": "2026-12-16",
  "imobiliarias_sem_site_util": "buscas por imobiliárias retornaram só portais agregadores (trovit, mitula, casamineira)",
  "obs_2026-11-21": "Chaves na Mão listagens truncadas; imobiliárias: sem site útil novo",
  "obs_2026-11-22": "Chaves na Mão truncado; WebSearch só portais; sem site de imobiliária útil",
@@ -41,5 +41,6 @@
  "obs_2026-12-12": "Chaves na Mão: 5 bairros lidos por completo via curl (Capim Macio 30/32); 1 novo aprovado (Pitimbu); ZAP/VivaReal/Imovelweb 403",
  "obs_2026-12-13": "Chaves na Mão: 5 bairros lidos por curl (Lagoa Nova 26, Candelária 14, Capim Macio 30, Pitimbu 10, Nova Parnamirim 24 - 100%); 20 candidatos novos, 0 aprovados (maioria de outros bairros); sem quedas; ZAP/VivaReal/Imovelweb 403 (não retestados)",
  "obs_2026-12-14": "Chaves na Mão: paginação só funciona em Capim Macio (demais bairros têm 1 página completa); 1 novo aprovado (Nova Parnamirim); ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar 200 sem listagem acessível; WebSearch só portais",
- "obs_2026-12-15": "Chaves na Mão: 5 bairros lidos por curl (LN 26, Cand 15, CM 30, Pit 11, NP 27 - 100%); 1 novo aprovado (Nova Parnamirim 49839411, andar/elevador a confirmar); sem quedas; ZAP/VivaReal/Imovelweb/OLX não retestados (403 histórico)"
+ "obs_2026-12-15": "Chaves na Mão: 5 bairros lidos por curl (LN 26, Cand 15, CM 30, Pit 11, NP 27 - 100%); 1 novo aprovado (Nova Parnamirim 49839411, andar/elevador a confirmar); sem quedas; ZAP/VivaReal/Imovelweb/OLX não retestados (403 histórico)",
+ "obs_2026-12-16": "Chaves na Mão: 5 bairros lidos por curl (LN 27, Cand 15, CM 32, Pit 11, NP 24 - 100%); 1 novo aprovado (Lagoa Nova 49862577, área/andar/elevador a confirmar); sem quedas; 5 eliminados; ZAP/VivaReal/Imovelweb/OLX não retestados (403 histórico)"
 }

@@ -261,7 +261,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-15",
+  "ultimo_visto": "2026-12-16",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -806,7 +806,7 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-15",
+  "ultimo_visto": "2026-12-16",
   "historico_precos": [
    {
     "data": "2026-11-09",
@@ -1187,7 +1187,7 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-15",
+  "ultimo_visto": "2026-12-16",
   "historico_precos": [
    {
     "data": "2026-11-26",
@@ -1302,7 +1302,7 @@
   ],
   "nota": 15,
   "primeiro_visto": "2026-12-12",
-  "ultimo_visto": "2026-12-15",
+  "ultimo_visto": "2026-12-16",
   "historico_precos": [
    {
     "data": "2026-12-12",
@@ -1391,6 +1391,53 @@
    {
     "data": "2026-12-15",
     "custo_total": 2200
+   }
+  ]
+ },
+ "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-lagoa-nova-RS1750/id-49862577/": {
+  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-lagoa-nova-RS1750/id-49862577/",
+  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-lagoa-nova-RS1750/id-49862577/",
+  "titulo": "Apartamento 3 quartos, 2 banheiros, 1 vaga – Lagoa Nova (rua calçada, guarita)",
+  "bairro": "Lagoa Nova",
+  "aluguel": 1750,
+  "condominio": 450,
+  "iptu": 80,
+  "area": null,
+  "quartos": 3,
+  "banheiros": 2,
+  "vagas": 1,
+  "andar": null,
+  "imobiliaria": "Expansão Imóveis",
+  "creci": "1772",
+  "telefone": null,
+  "whatsapp": null,
+  "varanda": 0,
+  "p24": 0,
+  "vent": 0,
+  "mob": 0,
+  "atual": "2026-12-16",
+  "conf": [
+   "área a confirmar",
+   "andar a confirmar",
+   "elevador a confirmar",
+   "IPTU não informado (estimado R$ 80; custo total a confirmar)"
+  ],
+  "iptu_est": 1,
+  "custo_total": 2280,
+  "ppm2": null,
+  "nota": 0,
+  "flags": [
+   "área a confirmar",
+   "andar a confirmar",
+   "elevador a confirmar",
+   "IPTU não informado (estimado R$ 80; custo total a confirmar)"
+  ],
+  "primeiro_visto": "2026-12-16",
+  "ultimo_visto": "2026-12-16",
+  "historico_precos": [
+   {
+    "data": "2026-12-16",
+    "custo_total": 2280
    }
   ]
  }
