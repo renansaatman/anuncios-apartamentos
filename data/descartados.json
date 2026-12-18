@@ -614,5 +614,25 @@
  "49855459": {
   "data": "2026-12-17",
   "motivo": "aluguel R$ 2.700 > limite"
+ },
+ "49950412": {
+  "data": "2026-12-18",
+  "motivo": "1 banheiro (só banheiro social)"
+ },
+ "49950521": {
+  "data": "2026-12-18",
+  "motivo": "custo total > R$ 2.300 (aluguel 2.400)"
+ },
+ "49968802": {
+  "data": "2026-12-18",
+  "motivo": "custo total > R$ 2.300 (aluguel 2.800)"
+ },
+ "49959661": {
+  "data": "2026-12-18",
+  "motivo": "custo total > R$ 2.300 (aluguel 3.500) e 1 banheiro"
+ },
+ "49970506": {
+  "data": "2026-12-18",
+  "motivo": "custo total > R$ 2.300 (aluguel 6.200)"
  }
 }
