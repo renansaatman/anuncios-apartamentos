@@ -261,7 +261,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-18",
+  "ultimo_visto": "2026-12-19",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -810,7 +810,7 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-18",
+  "ultimo_visto": "2026-12-19",
   "historico_precos": [
    {
     "data": "2026-11-09",
@@ -1198,7 +1198,7 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-18",
+  "ultimo_visto": "2026-12-19",
   "historico_precos": [
    {
     "data": "2026-11-26",
@@ -1549,7 +1549,7 @@
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "primeiro_visto": "2026-12-18",
-  "ultimo_visto": "2026-12-18",
+  "ultimo_visto": "2026-12-19",
   "titulo": "2 quartos (1 suíte), 58 m², Lagoa Nova – aluguel com condomínio e IPTU inclusos",
   "bairro": "Lagoa Nova",
   "aluguel": 2200,
@@ -1584,6 +1584,50 @@
   "historico_precos": [
    {
     "data": "2026-12-18",
+    "custo_total": 2200
+   }
+  ],
+  "nota": 3
+ },
+ "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49982503/": {
+  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49982503/",
+  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49982503/",
+  "primeiro_visto": "2026-12-19",
+  "ultimo_visto": "2026-12-19",
+  "titulo": "Mobiliado, 2 quartos (1 suíte), 56 m², Av. Maria Lacerda Montenegro, 32 – aluguel com condomínio e IPTU inclusos",
+  "bairro": "Nova Parnamirim",
+  "aluguel": 2200,
+  "condominio": 0,
+  "iptu": 0,
+  "area": 56,
+  "quartos": 2,
+  "banheiros": 2,
+  "vagas": 1,
+  "andar": "a confirmar",
+  "imobiliaria": "Corretor Elienai",
+  "creci": "6395",
+  "telefone": null,
+  "whatsapp": null,
+  "varanda": 0,
+  "p24": 0,
+  "vent": 0,
+  "mob": 1,
+  "atual": "2026-12-18",
+  "conf": [
+   "andar a confirmar",
+   "elevador a confirmar"
+  ],
+  "custo_total": 2200,
+  "iptu_est": 0,
+  "flags": [
+   "andar a confirmar",
+   "elevador a confirmar",
+   "condomínio/IPTU incluídos no aluguel (informado no anúncio)"
+  ],
+  "ppm2": 39.285714285714285,
+  "historico_precos": [
+   {
+    "data": "2026-12-19",
     "custo_total": 2200
    }
   ],
