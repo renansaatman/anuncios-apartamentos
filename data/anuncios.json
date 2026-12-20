@@ -182,7 +182,8 @@
     "data": "2026-10-28",
     "custo_total": 1717
    }
-  ]
+  ],
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1100/id-19501199/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1100/id-19501199/",
@@ -261,13 +262,14 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-19",
+  "ultimo_visto": "2026-12-20",
   "historico_precos": [
    {
     "data": "2026-10-28",
     "custo_total": 1800
    }
-  ]
+  ],
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-rn-parnamirim-nova-parnamirim-85m2-RS1400/id-44183103/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-rn-parnamirim-nova-parnamirim-85m2-RS1400/id-44183103/",
@@ -810,14 +812,15 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-19",
+  "ultimo_visto": "2026-12-20",
   "historico_precos": [
    {
     "data": "2026-11-09",
     "custo_total": 2250
    }
   ],
-  "ppm2": 29.22077922077922
+  "ppm2": 29.22077922077922,
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-rn-natal-capim-macio-60m2-RS1500/id-47614159/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-rn-natal-capim-macio-60m2-RS1500/id-47614159/",
@@ -1198,14 +1201,15 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-19",
+  "ultimo_visto": "2026-12-20",
   "historico_precos": [
    {
     "data": "2026-11-26",
     "custo_total": 1730
    }
   ],
-  "ppm2": 28.833333333333332
+  "ppm2": 28.833333333333332,
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-45021937/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-45021937/",
@@ -1285,7 +1289,8 @@
     "custo_total": 1700
    }
   ],
-  "ppm2": 30.357142857142858
+  "ppm2": 30.357142857142858,
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-56m2-RS2300/id-47707038/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-56m2-RS2300/id-47707038/",
@@ -1323,7 +1328,8 @@
     "custo_total": 2300
    }
   ],
-  "ppm2": 41.07142857142857
+  "ppm2": 41.07142857142857,
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1800/id-49824134/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1800/id-49824134/",
@@ -1363,7 +1369,8 @@
     "custo_total": 1800
    }
   ],
-  "ppm2": 32.142857142857146
+  "ppm2": 32.142857142857146,
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49839411/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49839411/",
@@ -1408,7 +1415,8 @@
     "data": "2026-12-15",
     "custo_total": 2200
    }
-  ]
+  ],
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-lagoa-nova-RS1750/id-49862577/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-lagoa-nova-RS1750/id-49862577/",
@@ -1455,7 +1463,8 @@
     "data": "2026-12-16",
     "custo_total": 2280
    }
-  ]
+  ],
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49918252/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49918252/",
@@ -1498,7 +1507,8 @@
     "custo_total": 2200
    }
   ],
-  "nota": 4
+  "nota": 4,
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/",
@@ -1543,13 +1553,14 @@
     "custo_total": 2100
    }
   ],
-  "nota": 2
+  "nota": 2,
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "primeiro_visto": "2026-12-18",
-  "ultimo_visto": "2026-12-19",
+  "ultimo_visto": "2026-12-20",
   "titulo": "2 quartos (1 suíte), 58 m², Lagoa Nova – aluguel com condomínio e IPTU inclusos",
   "bairro": "Lagoa Nova",
   "aluguel": 2200,
@@ -1587,13 +1598,14 @@
     "custo_total": 2200
    }
   ],
-  "nota": 3
+  "nota": 3,
+  "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49982503/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49982503/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49982503/",
   "primeiro_visto": "2026-12-19",
-  "ultimo_visto": "2026-12-19",
+  "ultimo_visto": "2026-12-20",
   "titulo": "Mobiliado, 2 quartos (1 suíte), 56 m², Av. Maria Lacerda Montenegro, 32 – aluguel com condomínio e IPTU inclusos",
   "bairro": "Nova Parnamirim",
   "aluguel": 2200,
@@ -1631,6 +1643,7 @@
     "custo_total": 2200
    }
   ],
-  "nota": 3
+  "nota": 3,
+  "provavelmente_alugado": false
  }
 }
