@@ -15,7 +15,7 @@
  "portais_sem_resultado": [
   "quintoandar"
  ],
- "ultima_execucao": "2026-12-20",
+ "ultima_execucao": "2026-12-21",
  "imobiliarias_sem_site_util": "buscas por imobiliárias retornaram só portais agregadores (trovit, mitula, casamineira)",
  "obs_2026-11-21": "Chaves na Mão listagens truncadas; imobiliárias: sem site útil novo",
  "obs_2026-11-22": "Chaves na Mão truncado; WebSearch só portais; sem site de imobiliária útil",
@@ -46,5 +46,6 @@
  "obs_2026-12-17": "Chaves na Mão: 1 página por bairro (111 anúncios, 30 lidos no máx. por listagem); 2 novos aprovados (Nova Parnamirim); portais ZAP/VivaReal/Imovelweb 403",
  "obs_2026-12-18": "Chaves na Mão lido via curl (JSON da listagem); imobiliárias sem site útil (emobi sem listagem); ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar sem listagem",
  "obs_2026-12-19": "Chaves na Mão completo via curl (JSON embutido, 108/108); ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar sem listagem; Loft 404; WebSearch só portais; sem site de imobiliária útil",
- "obs_2026-12-20": "Chaves na Mão: listagens base (curl) + filtro 2-quartos com \"Ver mais\" (Playwright; extras são bairros vizinhos); 0 novos aprovados; ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar sem listagem; sem site de imobiliária útil"
+ "obs_2026-12-20": "Chaves na Mão: listagens base (curl) + filtro 2-quartos com \"Ver mais\" (Playwright; extras são bairros vizinhos); 0 novos aprovados; ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar sem listagem; sem site de imobiliária útil",
+ "obs_2026-12-21": "Chaves na Mão via curl: 3 listagens por bairro (ordem padrão, menor preço, 2+ quartos) limitadas à 1ª página (paginação não acessível por curl); 25 inéditos avaliados, 0 aprovados; ZAP/VivaReal/Imovelweb/OLX 403 (não retestados); QuintoAndar sem listagem; sem site de imobiliária útil"
 }
