@@ -25,7 +25,7 @@
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS838/id-47228691/",
   "custo_total": 2299,
   "ppm2": 30.653333333333332,
-  "nota": 18,
+  "nota": 28,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar"
@@ -114,7 +114,7 @@
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-candelaria-75m2-RS1300/id-45411035/",
   "custo_total": 1765,
   "ppm2": 24.866666666666667,
-  "nota": 49,
+  "nota": 53,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -167,7 +167,7 @@
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-58m2-RS1350/id-43004714/",
   "custo_total": 1717,
   "ppm2": 29.603448275862068,
-  "nota": 24,
+  "nota": 29,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar"
@@ -211,7 +211,7 @@
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1100/id-19501199/",
   "custo_total": 1180,
   "ppm2": 18.153846153846153,
-  "nota": 48,
+  "nota": 45,
   "flags": [
    "elevador a confirmar",
    "custo total a confirmar (IPTU estimado; título cita R$ 1.200)"
@@ -254,7 +254,7 @@
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-74m2-RS1800/id-41664360/",
   "custo_total": 1800,
   "ppm2": 24.324324324324323,
-  "nota": 28,
+  "nota": 32,
   "flags": [
    "elevador a confirmar"
   ],
@@ -262,7 +262,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-22",
+  "ultimo_visto": "2026-12-23",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -297,7 +297,7 @@
   "imobiliaria": "TR Imóveis",
   "atual": "2026-10-15",
   "custo_total": 1850,
-  "nota": 25,
+  "nota": 27,
   "conf": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -345,7 +345,7 @@
   "imobiliaria": "Intelecto Assessoria Imobiliária",
   "atual": "2026-10-26",
   "custo_total": 1830,
-  "nota": 1,
+  "nota": 8,
   "conf": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -391,7 +391,7 @@
   "iptu_est": 0,
   "custo_total": 2299,
   "ppm2": 30.653333333333332,
-  "nota": 8,
+  "nota": 18,
   "flags": [
    "andar a confirmar",
    "custo total a confirmar"
@@ -437,7 +437,7 @@
    "IPTU incluso no aluguel (a confirmar)"
   ],
   "custo_total": 1695,
-  "nota": 37,
+  "nota": 21,
   "primeiro_visto": "2026-11-01",
   "ultimo_visto": "2026-11-19",
   "historico_precos": [
@@ -476,7 +476,7 @@
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-candelaria-95m2-RS1400/id-48040759/",
   "custo_total": 1800,
   "ppm2": 18.94736842105263,
-  "nota": 25,
+  "nota": 23,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -532,7 +532,7 @@
    "CRECI a confirmar",
    "atualizado em 27/09 (>7 dias)"
   ],
-  "nota": 44,
+  "nota": 31,
   "primeiro_visto": "2026-11-03",
   "ultimo_visto": "2026-11-09",
   "historico_precos": [
@@ -587,7 +587,7 @@
     "custo_total": 2090
    }
   ],
-  "nota": 18,
+  "nota": 24,
   "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-78m2-RS2200/id-46873397/": {
@@ -629,7 +629,7 @@
     "custo_total": 2200
    }
   ],
-  "nota": 4,
+  "nota": 12,
   "provavelmente_alugado": true
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-parnamirim-nova-parnamirim-70m2-RS1950/id-47781164/": {
@@ -689,7 +689,7 @@
   "telefone": null,
   "whatsapp": null,
   "custo_total": 1380,
-  "nota": 32,
+  "nota": 18,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -727,7 +727,7 @@
   "telefone": null,
   "whatsapp": null,
   "custo_total": 1480,
-  "nota": 29,
+  "nota": 14,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -765,7 +765,7 @@
   "telefone": null,
   "whatsapp": null,
   "custo_total": 2250,
-  "nota": 2,
+  "nota": 0,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -802,7 +802,7 @@
   "telefone": null,
   "whatsapp": null,
   "custo_total": 2250,
-  "nota": 12,
+  "nota": 0,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -812,7 +812,7 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-22",
+  "ultimo_visto": "2026-12-23",
   "historico_precos": [
    {
     "data": "2026-11-09",
@@ -840,7 +840,7 @@
   "telefone": null,
   "whatsapp": null,
   "custo_total": 1930,
-  "nota": 13,
+  "nota": 0,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -878,7 +878,7 @@
   "creci": null,
   "telefone": null,
   "whatsapp": null,
-  "nota": 31,
+  "nota": 30,
   "portaria24": true,
   "flags": [
    "elevador a confirmar (anúncio cita acesso por escada – provavelmente sem elevador)",
@@ -925,7 +925,7 @@
   "atual": "2026-11-14",
   "custo_total": 2100,
   "ppm2": 38.18181818181818,
-  "nota": 12,
+  "nota": 16,
   "conf": [
    "elevador a confirmar",
    "andar a confirmar (nº)",
@@ -973,7 +973,7 @@
    "elevador a confirmar",
    "custo total a confirmar (cond./IPTU estimados)"
   ],
-  "nota": 4,
+  "nota": 15,
   "primeiro_visto": "2026-11-18",
   "ultimo_visto": "2026-11-25",
   "historico_precos": [
@@ -1071,7 +1071,7 @@
    "banheiros a confirmar",
    "vaga a confirmar"
   ],
-  "nota": 0,
+  "nota": 2,
   "primeiro_visto": "2026-11-18",
   "ultimo_visto": "2026-11-19",
   "historico_precos": [
@@ -1119,7 +1119,7 @@
   "iptu_est": 1,
   "custo_total": 1890,
   "ppm2": 23.625,
-  "nota": 16,
+  "nota": 21,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -1155,7 +1155,7 @@
   "creci": "CRECI-RN 4609",
   "telefone": null,
   "whatsapp": null,
-  "nota": 14,
+  "nota": 0,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -1193,7 +1193,7 @@
   "telefone": null,
   "whatsapp": null,
   "varanda": 1,
-  "nota": 32,
+  "nota": 20,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -1201,7 +1201,7 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-22",
+  "ultimo_visto": "2026-12-23",
   "historico_precos": [
    {
     "data": "2026-11-26",
@@ -1229,7 +1229,7 @@
   "creci": "5803",
   "telefone": "(84) 99658-2659",
   "whatsapp": "84987365464",
-  "nota": 14,
+  "nota": 1,
   "flags": [
    "andar a confirmar",
    "condomínio/IPTU a confirmar (anúncio indica isento)",
@@ -1269,7 +1269,7 @@
   "creci": null,
   "telefone": null,
   "whatsapp": null,
-  "nota": 21,
+  "nota": 14,
   "flags": [
    "andar a confirmar",
    "elevador a confirmar",
@@ -1319,7 +1319,7 @@
    "andar a confirmar",
    "condomínio e IPTU incluídos no aluguel (R$ 2.300 total)"
   ],
-  "nota": 20,
+  "nota": 7,
   "primeiro_visto": "2026-12-12",
   "ultimo_visto": "2026-12-21",
   "historico_precos": [
@@ -1360,7 +1360,7 @@
    "condomínio e IPTU incluídos no aluguel",
    "nº CRECI a confirmar"
   ],
-  "nota": 28,
+  "nota": 10,
   "primeiro_visto": "2026-12-14",
   "ultimo_visto": "2026-12-21",
   "historico_precos": [
@@ -1507,14 +1507,14 @@
     "custo_total": 2200
    }
   ],
-  "nota": 4,
+  "nota": 7,
   "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/",
   "primeiro_visto": "2026-12-17",
-  "ultimo_visto": "2026-12-21",
+  "ultimo_visto": "2026-12-23",
   "titulo": "2 quartos (1 suíte), 63 m², Res. Recanto dos Pássaros, Av. Gandhi, 2153 – Nova Parnamirim",
   "bairro": "Nova Parnamirim",
   "aluguel": 1700,
@@ -1553,14 +1553,14 @@
     "custo_total": 2100
    }
   ],
-  "nota": 2,
+  "nota": 13,
   "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "primeiro_visto": "2026-12-18",
-  "ultimo_visto": "2026-12-22",
+  "ultimo_visto": "2026-12-23",
   "titulo": "2 quartos (1 suíte), 58 m², Lagoa Nova – aluguel com condomínio e IPTU inclusos",
   "bairro": "Lagoa Nova",
   "aluguel": 2200,
@@ -1598,7 +1598,7 @@
     "custo_total": 2200
    }
   ],
-  "nota": 3,
+  "nota": 8,
   "provavelmente_alugado": false
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49982503/": {
@@ -1643,7 +1643,51 @@
     "custo_total": 2200
    }
   ],
-  "nota": 3,
+  "nota": 7,
   "provavelmente_alugado": false
+ },
+ "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-50102148/": {
+  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-50102148/",
+  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-50102148/",
+  "primeiro_visto": "2026-12-23",
+  "ultimo_visto": "2026-12-23",
+  "titulo": "2 quartos (1 suíte), 55 m², Cond. Nautillus, Av. Abel Cabral",
+  "bairro": "Nova Parnamirim",
+  "aluguel": 1900,
+  "condominio": 300,
+  "iptu": 50,
+  "area": 55,
+  "quartos": 2,
+  "banheiros": 2,
+  "vagas": 1,
+  "andar": "a confirmar",
+  "imobiliaria": "Jean Imóveis (corretor Jean Raniere)",
+  "creci": "5803",
+  "telefone": null,
+  "whatsapp": null,
+  "varanda": 1,
+  "p24": 1,
+  "vent": 0,
+  "mob": 0,
+  "atual": "2026-12-22",
+  "conf": [
+   "andar a confirmar",
+   "custo total a confirmar"
+  ],
+  "custo_total": 2250,
+  "iptu_est": 1,
+  "flags": [
+   "andar a confirmar",
+   "custo total a confirmar (cond./IPTU estimados)"
+  ],
+  "historico_precos": [
+   {
+    "data": "2026-12-23",
+    "custo_total": 2250
+   }
+  ],
+  "provavelmente_alugado": false,
+  "ppm2": 40.90909090909091,
+  "nota": 24
  }
 }
