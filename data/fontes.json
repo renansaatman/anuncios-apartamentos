@@ -15,7 +15,7 @@
  "portais_sem_resultado": [
   "quintoandar"
  ],
- "ultima_execucao": "2026-12-23",
+ "ultima_execucao": "2026-12-24",
  "imobiliarias_sem_site_util": "buscas por imobiliárias retornaram só portais agregadores (trovit, mitula, casamineira)",
  "obs_2026-11-21": "Chaves na Mão listagens truncadas; imobiliárias: sem site útil novo",
  "obs_2026-11-22": "Chaves na Mão truncado; WebSearch só portais; sem site de imobiliária útil",
@@ -49,5 +49,6 @@
  "obs_2026-12-20": "Chaves na Mão: listagens base (curl) + filtro 2-quartos com \"Ver mais\" (Playwright; extras são bairros vizinhos); 0 novos aprovados; ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar sem listagem; sem site de imobiliária útil",
  "obs_2026-12-21": "Chaves na Mão via curl: 3 listagens por bairro (ordem padrão, menor preço, 2+ quartos) limitadas à 1ª página (paginação não acessível por curl); 25 inéditos avaliados, 0 aprovados; ZAP/VivaReal/Imovelweb/OLX 403 (não retestados); QuintoAndar sem listagem; sem site de imobiliária útil",
  "obs_2026-12-22": "Chaves na Mão completo via curl (107/107 lidos, JSON embutido); 5 inéditos, 0 aprovados (1 duplicado); ZAP/VivaReal/Imovelweb/OLX 403 (não retestados); QuintoAndar sem listagem; sem site de imobiliária útil",
- "obs_2026-12-23": "Chaves na Mão: botão \"Ver mais imóveis\" (Playwright) carregou 30-47 cards por bairro; 1 novo aprovado (Nautillus); ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar 200 mas sem listagem acessível"
+ "obs_2026-12-23": "Chaves na Mão: botão \"Ver mais imóveis\" (Playwright) carregou 30-47 cards por bairro; 1 novo aprovado (Nautillus); ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar 200 mas sem listagem acessível",
+ "obs_2026-12-24": "Chaves na Mão completo via curl (JSON embutido; Capim Macio 2ª página via ordenações filtro=or:N); ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar 200 sem dados úteis; Loft 404; WebSearch só portais agregadores"
 }

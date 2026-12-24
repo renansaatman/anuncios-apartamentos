@@ -834,5 +834,21 @@
  "50103447": {
   "data": "2026-12-23",
   "motivo": "fora dos critérios (bairro/quartos/preço na listagem)"
+ },
+ "50132054": {
+  "data": "2026-12-24",
+  "motivo": "apenas 1 banheiro (banheiro social) confirmado"
+ },
+ "50070064": {
+  "data": "2026-12-24",
+  "motivo": "2º andar confirmado"
+ },
+ "50093212": {
+  "data": "2026-12-24",
+  "motivo": "custo total acima de R$ 2.300 (aluguel R$ 2.650)"
+ },
+ "50126890": {
+  "data": "2026-12-24",
+  "motivo": "custo total acima de R$ 2.300 (aluguel R$ 2.400 + cond.)"
  }
 }
