@@ -262,7 +262,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-25",
+  "ultimo_visto": "2026-12-26",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -812,7 +812,7 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-25",
+  "ultimo_visto": "2026-12-26",
   "historico_precos": [
    {
     "data": "2026-11-09",
@@ -1201,7 +1201,7 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-25",
+  "ultimo_visto": "2026-12-26",
   "historico_precos": [
    {
     "data": "2026-11-26",
@@ -1514,7 +1514,7 @@
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/",
   "primeiro_visto": "2026-12-17",
-  "ultimo_visto": "2026-12-25",
+  "ultimo_visto": "2026-12-26",
   "titulo": "2 quartos (1 suíte), 63 m², Res. Recanto dos Pássaros, Av. Gandhi, 2153 – Nova Parnamirim",
   "bairro": "Nova Parnamirim",
   "aluguel": 1700,
@@ -1560,7 +1560,7 @@
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "primeiro_visto": "2026-12-18",
-  "ultimo_visto": "2026-12-25",
+  "ultimo_visto": "2026-12-26",
   "titulo": "2 quartos (1 suíte), 58 m², Lagoa Nova – aluguel com condomínio e IPTU inclusos",
   "bairro": "Lagoa Nova",
   "aluguel": 2200,
@@ -1650,7 +1650,7 @@
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-50102148/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-50102148/",
   "primeiro_visto": "2026-12-23",
-  "ultimo_visto": "2026-12-25",
+  "ultimo_visto": "2026-12-26",
   "titulo": "2 quartos (1 suíte), 55 m², Cond. Nautillus, Av. Abel Cabral",
   "bairro": "Nova Parnamirim",
   "aluguel": 1900,
@@ -1689,5 +1689,48 @@
   "provavelmente_alugado": false,
   "ppm2": 40.90909090909091,
   "nota": 24
+ },
+ "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-70m2-RS2212/id-50152276/": {
+  "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-70m2-RS2212/id-50152276/",
+  "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-70m2-RS2212/id-50152276/",
+  "titulo": "2 quartos (1 suíte), 70 m², Cond. Uruaçu IV, Rua Virginópolis, 80",
+  "bairro": "Nova Parnamirim",
+  "aluguel": 2212,
+  "condominio": 0,
+  "iptu": 0,
+  "area": 70,
+  "quartos": 2,
+  "banheiros": 2,
+  "vagas": 1,
+  "andar": "a confirmar",
+  "imobiliaria": "Imobiliária (ref. HB1699)",
+  "creci": "3394 J",
+  "telefone": "(84) 3206-2060",
+  "whatsapp": "(84) 99137-7577",
+  "varanda": 0,
+  "p24": 1,
+  "vent": 1,
+  "mob": 0,
+  "atual": "2026-12-25",
+  "custo_total": 2212,
+  "ppm2": 31.6,
+  "nota": 27,
+  "flags": [
+   "andar a confirmar",
+   "elevador a confirmar",
+   "custo total a confirmar (aluguel \"com taxas inclusas\"; IPTU não informado)"
+  ],
+  "conf": [
+   "andar a confirmar",
+   "elevador a confirmar"
+  ],
+  "primeiro_visto": "2026-12-26",
+  "ultimo_visto": "2026-12-26",
+  "historico_precos": [
+   {
+    "data": "2026-12-26",
+    "custo_total": 2212
+   }
+  ]
  }
 }
