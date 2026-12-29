@@ -15,7 +15,7 @@
  "portais_sem_resultado": [
   "quintoandar"
  ],
- "ultima_execucao": "2026-12-28",
+ "ultima_execucao": "2026-12-29",
  "imobiliarias_sem_site_util": "buscas por imobiliárias retornaram só portais agregadores (trovit, mitula, casamineira)",
  "obs_2026-11-21": "Chaves na Mão listagens truncadas; imobiliárias: sem site útil novo",
  "obs_2026-11-22": "Chaves na Mão truncado; WebSearch só portais; sem site de imobiliária útil",
@@ -54,5 +54,6 @@
  "obs_2026-12-25": "Chaves na Mão completo via curl (109/109: LN 26, Cand 15, CM 33, Pit 6, NP 29; Capim Macio via filtros 2/3/4-quartos); 0 novos; ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar sem dados úteis; Loft 404; WebSearch só agregadores",
  "obs_2026-12-26": "Chaves na Mão via curl, 110/110 lidos; 1 novo aprovado (Uruaçu IV); portais 403 não retestados",
  "obs_2026-12-27": "Chaves na Mão via curl, 111/111 lidos (Capim Macio via 2ª página ?pg=2); 0 novos aprovados (1 eliminado: 1 quarto); ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar/Loft 200 sem listagem; sem site de imobiliária útil",
- "obs_2026-12-28": "Chaves na Mão via curl com ordenações/filtros (paginação indisponível); 0 novos aprovados; portais 403 não retestados"
+ "obs_2026-12-28": "Chaves na Mão via curl com ordenações/filtros (paginação indisponível); 0 novos aprovados; portais 403 não retestados",
+ "obs_2026-12-29": "Chaves na Mão via curl com JSON-LD (pg 1 e 2; 149 ofertas lidas, cobertura total dos 5 bairros); 0 novos aprovados; 8 conhecidos reabertos; portais 403 não retestados"
 }
