@@ -4,31 +4,31 @@
   "motivo": "custo total R$ 2.848"
  },
  "49323658": {
-  "data": "2026-12-11",
+  "data": "2026-12-31",
   "motivo": "custo total R$ 3.094"
  },
  "48812317": {
-  "data": "2026-12-11",
-  "motivo": "diária (temporada)"
+  "data": "2026-12-31",
+  "motivo": "temporada (diária)"
  },
  "47558923": {
-  "data": "2026-12-11",
-  "motivo": "custo total estimado > R$ 2.300 (aluguel 2.200 + cond/IPTU)"
+  "data": "2026-12-31",
+  "motivo": "custo estimado > R$ 2.300"
  },
  "49323655": {
   "data": "2026-12-11",
   "motivo": "área 51 m²"
  },
  "44549103": {
-  "data": "2026-12-11",
-  "motivo": "área 51 m²; total R$ 2.447"
+  "data": "2026-12-31",
+  "motivo": "área 51 m²"
  },
  "48511151": {
-  "data": "2026-12-11",
+  "data": "2026-12-31",
   "motivo": "1 banheiro"
  },
  "48493831": {
-  "data": "2026-12-11",
+  "data": "2026-12-31",
   "motivo": "área 52 m²"
  },
  "49667271": {
@@ -44,7 +44,7 @@
   "motivo": "térreo"
  },
  "49469108": {
-  "data": "2026-12-11",
+  "data": "2026-12-31",
   "motivo": "1 banheiro"
  },
  "49633547": {
@@ -52,20 +52,20 @@
   "motivo": "custo total estimado > R$ 2.300 (aluguel 2.200 + cond/IPTU)"
  },
  "47604675": {
-  "data": "2026-12-11",
-  "motivo": "térreo"
+  "data": "2026-12-31",
+  "motivo": "custo estimado > R$ 2.300"
  },
  "49323657": {
-  "data": "2026-12-11",
+  "data": "2026-12-31",
   "motivo": "1 banheiro"
  },
  "48294269": {
-  "data": "2026-12-11",
-  "motivo": "2º andar e sem vaga"
+  "data": "2026-12-31",
+  "motivo": "1 banheiro"
  },
  "48897343": {
-  "data": "2026-12-11",
-  "motivo": "custo total R$ 2.400 (confirmado)"
+  "data": "2026-12-31",
+  "motivo": "custo total R$ 2.400"
  },
  "48812228": {
   "data": "2026-12-12",
@@ -404,20 +404,20 @@
   "motivo": "aluguel R$ 3300 > 2.300"
  },
  "49051234": {
-  "data": "2026-12-12",
-  "motivo": "área 50-54 m² (< 55) na listagem"
+  "data": "2026-12-31",
+  "motivo": "área 50 m², 1 banheiro"
  },
  "47219429": {
   "data": "2026-12-12",
   "motivo": "área 50-54 m² (< 55) na listagem"
  },
  "29112809": {
-  "data": "2026-12-12",
-  "motivo": "área 50-54 m² (< 55) na listagem"
+  "data": "2026-12-31",
+  "motivo": "área 50 m²"
  },
  "48660018": {
-  "data": "2026-12-12",
-  "motivo": "área 50-54 m² (< 55) na listagem"
+  "data": "2026-12-31",
+  "motivo": "custo total R$ 2.312"
  },
  "49130095": {
   "data": "2026-12-13",
@@ -544,8 +544,8 @@
   "motivo": "fora dos bairros (Emaús)"
  },
  "49851291": {
-  "data": "2026-12-15",
-  "motivo": "custo total R$ 2.900 (aluguel 1.900 + cond. 800 + IPTU 200)"
+  "data": "2026-12-31",
+  "motivo": "custo total R$ 2.900"
  },
  "49856128": {
   "data": "2026-12-15",
@@ -656,7 +656,7 @@
   "motivo": "custo total R$ 3.800"
  },
  "50012011": {
-  "data": "2026-12-20",
+  "data": "2026-12-31",
   "motivo": "custo total R$ 2.700"
  },
  "31654314": {
@@ -780,8 +780,8 @@
   "motivo": "duplicado de 49982503 (mesmo imóvel reanunciado)"
  },
  "50073552": {
-  "data": "2026-12-23",
-  "motivo": "custo total estimado ~R$ 2.500 (aluguel 2.100 + cond./IPTU estimados)"
+  "data": "2026-12-31",
+  "motivo": "1 banheiro"
  },
  "39499467": {
   "data": "2026-12-23",
@@ -840,8 +840,8 @@
   "motivo": "apenas 1 banheiro (banheiro social) confirmado"
  },
  "50070064": {
-  "data": "2026-12-24",
-  "motivo": "2º andar confirmado"
+  "data": "2026-12-31",
+  "motivo": "2º andar, 1 banheiro"
  },
  "50093212": {
   "data": "2026-12-24",
@@ -1063,60 +1063,8 @@
   "data": "2026-12-28",
   "motivo": "aluguel R$ 7.000, 120 m², fora dos critérios (preço/área)"
  },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-capim-macio-167m2-RS3200/id-50191997/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-RS3300/id-49979068/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-RS3500/id-43245436/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-60m2-RS3200/id-50068044/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-66m2-RS3300/id-49196538/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-62m2-RS3000/id-39177581/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-RS3000/id-49942732/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-RS3400/id-33225157/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-RS6000/id-49293054/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-RS3500/id-49699061/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-59m2-RS4500/id-40086279/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-ponta-negra-59m2-RS3500/id-49764171/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-com-garagem-rn-natal-ponta-negra-RS2400/id-49777609/": {
-  "data": "2026-12-29",
-  "motivo": "fora dos bairros alvo ou acima de R$ 2.300 (Ponta Negra/Capim Macio 3 q R$3200)"
- },
- "50224783": {
-  "data": "2026-12-30",
-  "motivo": "aluguel R$ 2.700 (Pitimbu, acima de R$ 2.300)"
+ "49846494": {
+  "data": "2026-12-31",
+  "motivo": "custo estimado > R$ 2.300"
  }
 }
