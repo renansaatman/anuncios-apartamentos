@@ -16,7 +16,7 @@
  "portais_sem_resultado": [
   "quintoandar"
  ],
- "ultima_execucao": "2026-12-31",
+ "ultima_execucao": "2027-01-01",
  "imobiliarias_sem_site_util": "buscas por imobiliárias retornaram só portais agregadores (trovit, mitula, casamineira)",
  "obs_2026-11-21": "Chaves na Mão listagens truncadas; imobiliárias: sem site útil novo",
  "obs_2026-11-22": "Chaves na Mão truncado; WebSearch só portais; sem site de imobiliária útil",
@@ -56,5 +56,6 @@
  "obs_2026-12-26": "Chaves na Mão via curl, 110/110 lidos; 1 novo aprovado (Uruaçu IV); portais 403 não retestados",
  "obs_2026-12-27": "Chaves na Mão via curl, 111/111 lidos (Capim Macio via 2ª página ?pg=2); 0 novos aprovados (1 eliminado: 1 quarto); ZAP/VivaReal/Imovelweb/OLX 403; QuintoAndar/Loft 200 sem listagem; sem site de imobiliária útil",
  "obs_2026-12-28": "Chaves na Mão via curl com ordenações/filtros (paginação indisponível); 0 novos aprovados; portais 403 não retestados",
- "obs_2026-12-31": "Chaves na Mão: listagens completas (totalResults = lidos); 0 novos aprovados; ZAP/VivaReal/Imovelweb/OLX 403; sem site de imobiliária útil"
+ "obs_2026-12-31": "Chaves na Mão: listagens completas (totalResults = lidos); 0 novos aprovados; ZAP/VivaReal/Imovelweb/OLX 403; sem site de imobiliária útil",
+ "obs_2027-01-01": "Chaves na Mão: listagens completas via curl (107/107); 0 novos aprovados (6 eliminados); 8 aprovados de ontem ficaram Indisponíveis; ZAP/VivaReal/Imovelweb/OLX 403 não retestados"
 }

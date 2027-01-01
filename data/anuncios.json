@@ -183,7 +183,8 @@
     "custo_total": 1717
    }
   ],
-  "provavelmente_alugado": false
+  "provavelmente_alugado": true,
+  "indisponivel": "2027-01-01"
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1100/id-19501199/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1100/id-19501199/",
@@ -262,7 +263,7 @@
   "telefone": null,
   "whatsapp": null,
   "primeiro_visto": "2026-10-28",
-  "ultimo_visto": "2026-12-31",
+  "ultimo_visto": "2027-01-01",
   "historico_precos": [
    {
     "data": "2026-10-28",
@@ -812,7 +813,7 @@
    "vaga a confirmar"
   ],
   "primeiro_visto": "2026-11-09",
-  "ultimo_visto": "2026-12-31",
+  "ultimo_visto": "2027-01-01",
   "historico_precos": [
    {
     "data": "2026-11-09",
@@ -1201,7 +1202,7 @@
    "CRECI a confirmar"
   ],
   "primeiro_visto": "2026-11-26",
-  "ultimo_visto": "2026-12-31",
+  "ultimo_visto": "2027-01-01",
   "historico_precos": [
    {
     "data": "2026-11-26",
@@ -1290,7 +1291,8 @@
    }
   ],
   "ppm2": 30.357142857142858,
-  "provavelmente_alugado": false
+  "provavelmente_alugado": true,
+  "indisponivel": "2027-01-01"
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-56m2-RS2300/id-47707038/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-pitimbu-56m2-RS2300/id-47707038/",
@@ -1329,7 +1331,8 @@
    }
   ],
   "ppm2": 41.07142857142857,
-  "provavelmente_alugado": false
+  "provavelmente_alugado": true,
+  "indisponivel": "2027-01-01"
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1800/id-49824134/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS1800/id-49824134/",
@@ -1370,7 +1373,8 @@
    }
   ],
   "ppm2": 32.142857142857146,
-  "provavelmente_alugado": false
+  "provavelmente_alugado": true,
+  "indisponivel": "2027-01-01"
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49839411/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49839411/",
@@ -1416,7 +1420,8 @@
     "custo_total": 2200
    }
   ],
-  "provavelmente_alugado": false
+  "provavelmente_alugado": true,
+  "indisponivel": "2027-01-01"
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-lagoa-nova-RS1750/id-49862577/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-3-quartos-com-garagem-rn-natal-lagoa-nova-RS1750/id-49862577/",
@@ -1464,7 +1469,8 @@
     "custo_total": 2280
    }
   ],
-  "provavelmente_alugado": false
+  "provavelmente_alugado": true,
+  "indisponivel": "2027-01-01"
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49918252/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-56m2-RS2200/id-49918252/",
@@ -1508,13 +1514,14 @@
    }
   ],
   "nota": 7,
-  "provavelmente_alugado": false
+  "provavelmente_alugado": true,
+  "indisponivel": "2027-01-01"
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-63m2-RS1700/id-49921130/",
   "primeiro_visto": "2026-12-17",
-  "ultimo_visto": "2026-12-31",
+  "ultimo_visto": "2027-01-01",
   "titulo": "2 quartos (1 suíte), 63 m², Res. Recanto dos Pássaros, Av. Gandhi, 2153 – Nova Parnamirim",
   "bairro": "Nova Parnamirim",
   "aluguel": 1700,
@@ -1560,7 +1567,7 @@
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-natal-lagoa-nova-RS2200/id-49976388/",
   "primeiro_visto": "2026-12-18",
-  "ultimo_visto": "2026-12-31",
+  "ultimo_visto": "2027-01-01",
   "titulo": "2 quartos (1 suíte), 58 m², Lagoa Nova – aluguel com condomínio e IPTU inclusos",
   "bairro": "Lagoa Nova",
   "aluguel": 2200,
@@ -1644,13 +1651,14 @@
    }
   ],
   "nota": 7,
-  "provavelmente_alugado": false
+  "provavelmente_alugado": true,
+  "indisponivel": "2027-01-01"
  },
  "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-50102148/": {
   "id": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-50102148/",
   "url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-2-quartos-com-garagem-rn-parnamirim-nova-parnamirim-RS1900/id-50102148/",
   "primeiro_visto": "2026-12-23",
-  "ultimo_visto": "2026-12-31",
+  "ultimo_visto": "2027-01-01",
   "titulo": "2 quartos (1 suíte), 55 m², Cond. Nautillus, Av. Abel Cabral",
   "bairro": "Nova Parnamirim",
   "aluguel": 1900,
@@ -1725,7 +1733,7 @@
    "elevador a confirmar"
   ],
   "primeiro_visto": "2026-12-26",
-  "ultimo_visto": "2026-12-31",
+  "ultimo_visto": "2027-01-01",
   "historico_precos": [
    {
     "data": "2026-12-26",
